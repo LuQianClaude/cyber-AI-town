@@ -1,0 +1,23 @@
+libapp.so ELF/AOT inspection
+Architecture: ELF64, little-endian, AArch64 (ARM64), shared object
+Sections (readelf -S):
+.rodata: file offset 0x340, virtual address 0x340, size 0x96d980 (9,? bytes)
+.text: file offset 0x970000, virtual address 0x970000, size 0x10fda90
+Exported Dart snapshot symbols:
+_kDartVmSnapshotInstructions
+_kDartIsolateSnapshotInstructions
+_kDartVmSnapshotData
+_kDartIsolateSnapshotData
+_kDartSnapshotBuildId
+The ELF dynamic symbol table exposes snapshot blobs, not Dart source-level method symbols.
+This inspection does not constitute AOT decompilation.
+
+
+Flutter/Dart runtime identification from libflutter.so and snapshot headers:
+- Dart SDK: 3.11.4 (stable)
+- Runtime build timestamp string: Tue Mar 24 01:02:20 2026 -0700
+- Target: android_arm64
+- Snapshot version/hash string: 78da37fed6bf1489361a312568249f3f
+- Snapshot flags: product no-code_comments no-dwarf_stack_traces_mode dedup_instructions no-asserts arm64 android compressed-pointers null-safety
+
+The Dart version was read from the embedded runtime version string in libflutter.so. The snapshot hash and flags were read from the Dart snapshot header in libapp.so.
