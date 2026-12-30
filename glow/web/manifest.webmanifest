@@ -1,0 +1,20 @@
+{
+  "name": "微光 Glow",
+  "short_name": "微光",
+  "description": "自带模型 Key 的私人陪伴应用，聊天记录只存在你的设备上。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0a12",
+  "theme_color": "#0c0a12",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
